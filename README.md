@@ -13,7 +13,7 @@ Digital humanities, cultural and media research, and creative computing. This po
 - [Shipwrecks Explorer](https://shipwrecks-explorer.pages.dev/) — an interactive map, register and timeline for exploring published ancient shipwreck records.
 - [Confronting Rumours](https://campus.chinadailyasia.com/en/home/12/winner?id=678) — a data journalism entry featured on the China Daily Campus News Awards website.
 
-[Publications](https://yiran-cheng.github.io/#publications) · [Academic CV](https://yiran-cheng.github.io/cv.html)
+[Publications](https://yiran-cheng.github.io/#publications)
 
 ## Contact
 
